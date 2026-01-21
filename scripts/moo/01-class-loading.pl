@@ -1,0 +1,3 @@
+package main;
+
+use Moo;
